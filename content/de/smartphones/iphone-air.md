@@ -48,7 +48,7 @@ services:
       Trockene.
   backcover:
     enabled: true
-    price: 225€
+    price: 255€
     description: Nicht nur innere Werte zählen. Bringen Sie Ihr Smartphone mit
       unserem Backcover Austausch wieder in Top-Form.
   platine:
