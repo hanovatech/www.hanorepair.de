@@ -8,23 +8,23 @@ heading: Über uns
 team:
   - name: A. Khan
     position: Geschäftsführer
-    image: /images/team/akhan.jpg
+    image: /uploads/matching-red-shirt-profile-avatars.png
     bio: ""
   - name: S. Oubari
     position: Vertriebsleitung / Geschäftskundenbetreuung
-    image: /images/team/soubari.jpg
+    image: /uploads/matching-red-shirt-profile-avatars.png
     bio: ""
   - name: I. Fidan
     position: Betriebsleitung / Privatkundenbetreuung
-    image: /images/team/ifidan.jpg
+    image: /uploads/matching-red-shirt-profile-avatars.png
     bio: ""
   - name: S. Khan
     position: Interne Verwaltung & Human Resources
-    image: /uploads/blank-profile-female-1-e1546536793831.jpg
+    image: /uploads/matching-red-shirt-profile-avatars-2.png
     bio: ""
   - name: W. Schreiber
     position: Finanzbuchhaltung & Mahnwesen
-    image: /uploads/blank-profile-female-1-e1546536793831.jpg
+    image: /uploads/matching-red-shirt-profile-avatars-2.png
     bio: ""
 gallery: []
 contact_form: true
