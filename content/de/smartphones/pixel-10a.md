@@ -1,9 +1,9 @@
 ---
-title: Pixel 10A ‣ Handy Reparatur Hannover 🛠️ Smartphone Werkstatt
-description: Pixel 10A
+title: Pixel 11 ‣ Handy Reparatur Hannover 🛠️ Smartphone Werkstatt
+description: Pixel 11
 date: 2025-02-03T19:12:00.000Z
 manufacturer: Google
-name: Pixel 10A
+name: Pixel 11
 services:
   ladebuchse:
     enabled: true
@@ -24,7 +24,7 @@ services:
       uns gerne vorbei.
   display:
     enabled: true
-    price: 245€
+    price: Auf Anfrage
     description: (AUSSENDISPLAY) Eines der wichtigsten Komponenten überhaupt. Zögern
       Sie nicht lange und genießen Sie bald wieder einwandfreie Bildqualität mit
       einem originalen Display.
@@ -70,7 +70,7 @@ services:
       auf eine klare Sicht.
   akku:
     enabled: true
-    price: 155€
+    price: Auf Anfrage
     description: Der Akku ist das Herzstück Ihres Geräts. Gerade in den Sommer- und
       in den Wintermonaten sind die Lithium-Ionen temperaturbedingten Strapazen
       ausgesetzt.
@@ -109,8 +109,8 @@ services:
       und schützt das Innere. Ein neuer Rahmen sorgt für ein -wie neu-
       Erscheinungsbild und liefert optimalen Schutz.
 ---
-# Wir reparieren Ihr Pixel 10A
+# Wir reparieren Ihr Pixel 11
 
-Ihr Smartphone ist kaputt oder hat einen Fehler? Wir bringen Ihr **Pixel 10A** wieder zum Laufen! Rufen Sie uns an unter [0511-34082318](tel:051134082318) oder kommen Sie direkt vorbei.
+Ihr Smartphone ist kaputt oder hat einen Fehler? Wir bringen Ihr **Pixel 11** wieder zum Laufen! Rufen Sie uns an unter [0511-34082318](tel:051134082318) oder kommen Sie direkt vorbei.
 
 Eine **Übersicht der häufigsten Reparaturen** und Preise finden Sie weiter unten auf dieser Seite. Sollte ihr Problem hier nicht gelistet sein, kontaktieren Sie uns bitte. Wir können auch Ihr Problem lösen!
