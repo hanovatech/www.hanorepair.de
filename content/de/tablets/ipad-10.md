@@ -1,9 +1,9 @@
 ---
-title: iPad 10 ‣ iPad Reparatur Hannover 🛠️ Tablet Werkstatt
-description: iPad 10
+title: iPad 10th ‣ iPad Reparatur Hannover 🛠️ Tablet Werkstatt
+description: iPad 10th
 date: 2024-06-23T22:14:00.000Z
 manufacturer: Apple
-name: iPad 10
+name: iPad 10th
 services:
   ladebuchse:
     enabled: true
@@ -102,8 +102,8 @@ services:
       und schützt das Innere. Ein neuer Rahmen sorgt für ein -wie neu-
       Erscheinungsbild und liefert optimalen Schutz.
 ---
-# Wir reparieren Ihr iPad 10
+# Wir reparieren Ihr iPad 10th
 
-Ihr iPad ist kaputt oder hat einen Fehler? Wir bringen Ihr **iPad 10** wieder zum Laufen! Rufen Sie uns an unter [0511-34082318](tel:051134082318) oder kommen Sie direkt vorbei.
+Ihr iPad ist kaputt oder hat einen Fehler? Wir bringen Ihr **iPad 10th** wieder zum Laufen! Rufen Sie uns an unter [0511-34082318](tel:051134082318) oder kommen Sie direkt vorbei.
 
 Eine **Übersicht der häufigsten Reparaturen** und Preise finden Sie weiter unten auf dieser Seite. Sollte ihr Problem hier nicht gelistet sein, kontaktieren Sie uns bitte. Wir können auch Ihr Problem lösen!
