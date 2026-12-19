@@ -1,9 +1,9 @@
 ---
 title: Apple ‣ Tablet Reparatur in Hannover 🛠️ Tablet Werkstatt
-description: 
+description: Apple iPad
+name: Apple
 heading: Apple iPads
 breadcrumb: Tablet Reparaturen
-name: Apple
 ---
 
 # Wir reparieren Ihr Apple iPad
