@@ -1,5 +1,5 @@
 ---
-title: Apple ‣ Tablet Reparatur in Hannover 🛠️ Tablet Werkstatt
+title: Apple ‣ iPad Reparatur in Hannover 🛠️ Tablet Werkstatt
 description: Apple iPad
 name: Apple
 heading: Apple iPads
