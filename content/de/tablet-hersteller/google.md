@@ -1,6 +1,6 @@
 ---
 title: Google ‣ Pixel Tab Reparatur in Hannover 🛠️ Tablet Werkstatt
-description: null
+description: Pixel Tab
 name: Google
 heading: Google Tablets
 breadcrumb: Tablet Reparaturen
