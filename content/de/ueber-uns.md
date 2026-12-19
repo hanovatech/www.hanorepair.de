@@ -7,25 +7,36 @@ description: Erfahren Sie mehr über Hanorepair, Ihre zuverlässige Smartphone
 heading: Über uns
 team:
   - name: A. Khan
-    position: Geschäftsführer
+    position: Microsoldering & Forensik
     image: /uploads/matching-red-shirt-profile-avatars.png
-    bio: ""
+    bio: Erster Angestellter bei Hanorepair Ende 2013. Seit 2021 Inhaber &
+      Geschäftsführer
   - name: S. Oubari
-    position: Vertriebsleitung / Geschäftskundenbetreuung
+    position: Vertriebsleitung & Geschäftskundenbetreuung
     image: /uploads/matching-red-shirt-profile-avatars.png
-    bio: ""
+    bio: Seit 2017 stolzes Teammitglied bei Hanorepair. Seit 2022 leitender
+      Angestellter
   - name: I. Fidan
-    position: Betriebsleitung / Privatkundenbetreuung
+    position: Betriebsleitung & Privatkundenbetreuung
     image: /uploads/matching-red-shirt-profile-avatars.png
-    bio: ""
+    bio: Seit 2016 stolzes Teammitglied bei Hanorepair. Seit 2024 Leitender
+      Angestellter
   - name: S. Khan
-    position: Interne Verwaltung & Human Resources
+    position: Interne Verwaltung & HR
     image: /uploads/matching-red-shirt-profile-avatars-2.png
-    bio: ""
+    bio: Seit 2021 stolzes Teammitglied bei Hanorepair.
   - name: W. Schreiber
     position: Finanzbuchhaltung & Mahnwesen
     image: /uploads/matching-red-shirt-profile-avatars-2.png
-    bio: ""
+    bio: "Eintritt: 2022"
+  - name: B. Mansiamina
+    image: /uploads/matching-red-shirt-profile-avatars.png
+    position: Kundenservice & Tel. Kundenbetreuung
+    bio: "Eintritt: 2023"
+  - name: K. Fidan
+    image: /uploads/matching-red-shirt-profile-avatars-2.png
+    position: Tel. Kundenbetreuung & Mail-Korrespondenz
+    bio: "Eintritt: 2026"
 gallery: []
 contact_form: true
 ---
