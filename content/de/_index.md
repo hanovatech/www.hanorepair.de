@@ -163,12 +163,12 @@ about:
   title: Über uns
   subtitle: Seit 2014 in Hannover
   bg_image: uploads/smartphone-repair3.jpg
-  content: Seit 2014 reparieren wir eure Handys, Smartphones & Tablets mit großem
-    Erfolg. Auch 10 Jahre später stehen wir noch genauso motiviert und
-    hilfsbereit für euch als zuverlässiger Reparaturdienstleister zur Seite. In
-    nahezu jedem Fall und bei jedem Problem ist die Lösung mit Uns vorhanden.
-    Jedem Problem und jedem Defekt sind wir gewachsen. Überzeug dich gerne
-    selbst!
+  content: Seit 2014 reparieren wir eure Handys, Smartphones, Tablets & Computer
+    mit größtem Engagement. Auch mehr als ein Jahrzehnt später stehen wir noch
+    genauso motiviert und hilfsbereit für euch als zuverlässiger
+    Reparaturdienstleister zur Stelle. In nahezu jedem Fall und bei jedem
+    Problem ist die Lösung mit Uns vorhanden. Jedem Problem und jedem Defekt
+    sind wir gewachsen. Überzeuge dich gerne selbst!
   about_item:
     - name: Schnelle Reparatur
       icon: fa-tachometer
@@ -180,8 +180,8 @@ about:
     - name: Die beste Qualität
       icon: fa-diamond
       content: Bei Hanorepair kommt nur die beste Qualität in Frage. Ob Originalteil
-        direkt vom Hersteller oder hochwertige Kopie, wir haben für jede
-        Preisklasse die beste verfügbare Qualität parat!
+        direkt vom Hersteller oder hochwertiges Aftermarket Bauteil, wir haben
+        für jede Preisklasse die beste verfügbare Qualität parat!
     - name: Garantie & Gewährleistung für jede Reparatur
       icon: fa-shield
       content: "Wir stehen hinter unserer Arbeit! Deshalb gewähren wir mit jeder
@@ -192,16 +192,16 @@ funfact:
   funfact_item:
     - name: Zufriedene Kunden
       icon: fa-trophy
-      count: "61329"
+      count: "64829"
     - name: Reparierte Smartphones
       icon: fa-mobile
-      count: "65771"
+      count: "79311"
     - name: Reparierte Tablets
       icon: fa-tablet
-      count: "7918"
+      count: "8306"
     - name: Reparierte Mac Geräte
       icon: fa-apple
-      count: "4590"
+      count: "8843"
 send_in_your_device:
   enable: false
   title: Sie möchten Ihr Gerät einsenden?
