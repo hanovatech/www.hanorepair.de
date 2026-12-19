@@ -1,9 +1,9 @@
 ---
 title: iPad 10 ‣ iPad Reparatur Hannover 🛠️ Tablet Werkstatt
-description: iPad 10 2022
+description: iPad 10
 date: 2024-06-23T22:14:00.000Z
 manufacturer: Apple
-name: iPad 10 2022
+name: iPad 10
 services:
   ladebuchse:
     enabled: true
