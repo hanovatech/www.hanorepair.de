@@ -1,5 +1,6 @@
 ---
-title: Lenovo ‣ Tablet Reparatur Hannover 🛠️ Tablet Werkstatt
+title: Lenovo Tab Reparatur Hannover 🛠️ Tablet Werkstatt
+description: Lenovo Tab
 name: Lenovo
 heading: Lenovo Tablets
 breadcrumb: Tablet Reparaturen
