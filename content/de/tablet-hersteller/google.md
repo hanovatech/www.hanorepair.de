@@ -1,9 +1,9 @@
 ---
-title: Google ‣ Tablet Reparatur in Hannover 🛠️ Tablet Werkstatt
-description: 
+title: Google ‣ Pixel Tab Reparatur in Hannover 🛠️ Tablet Werkstatt
+description: null
+name: Google
 heading: Google Tablets
 breadcrumb: Tablet Reparaturen
-name: Google
 ---
 
 # Wir reparieren Ihr Google Tablet
