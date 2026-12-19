@@ -1,9 +1,9 @@
 ---
-title: Galaxy Tab S10 FE+ ‣ Tablet Reparatur Hannover 🛠️ Tablet Werkstatt
-description: Galaxy Tab S10 FE+
+title: Galaxy Tab S11 ‣ Tablet Reparatur Hannover 🛠️ Tablet Werkstatt
+description: Galaxy Tab S11
 date: 2024-06-25T01:06:00.000Z
 manufacturer: Samsung
-name: Galaxy Tab S10 FE+
+name: Galaxy Tab S11
 services:
   ladebuchse:
     enabled: true
@@ -102,8 +102,8 @@ services:
       und schützt das Innere. Ein neuer Rahmen sorgt für ein -wie neu-
       Erscheinungsbild und liefert optimalen Schutz.
 ---
-# Wir reparieren Ihr Galaxy Tab S10 FE+
+# Wir reparieren Ihr Galaxy Tab S11
 
-Ihr Galaxy Tab ist kaputt oder hat einen Fehler? Wir bringen Ihr **Galaxy Tab S10 FE+** wieder zum Laufen! Rufen Sie uns an unter [0511-34082318](tel:051134082318) oder kommen Sie direkt vorbei.
+Ihr Galaxy Tab ist kaputt oder hat einen Fehler? Wir bringen Ihr **Galaxy Tab S11** wieder zum Laufen! Rufen Sie uns an unter [0511-34082318](tel:051134082318) oder kommen Sie direkt vorbei.
 
 Eine **Übersicht der häufigsten Reparaturen** und Preise finden Sie weiter unten auf dieser Seite. Sollte ihr Problem hier nicht gelistet sein, kontaktieren Sie uns bitte. Wir können auch Ihr Problem lösen!
