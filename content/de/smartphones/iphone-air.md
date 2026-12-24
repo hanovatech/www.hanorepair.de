@@ -1,7 +1,7 @@
 ---
 title: iPhone Air ‣ Handy Reparatur Hannover 🛠️ Smartphone Werkstatt
 description: iPhone Air
-date: 2026-02-24T01:28:00.000+01:00
+date: 2026-02-24T01:27:00.000+01:00
 manufacturer: Apple
 name: iPhone Air
 services:
